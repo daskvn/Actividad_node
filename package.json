@@ -1,0 +1,23 @@
+{
+  "name": "postgre-con-node",
+  "version": "1.0.0",
+  "description": "Conectar una base de datos PostgreSQL con Node.js aplicando las librerias necesarias",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "Diego Plaza",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "pg": "^8.21.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+  
+}
